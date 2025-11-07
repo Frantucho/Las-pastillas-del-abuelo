@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Las Pastillas del Abuelo — Informe Técnico</title>
+  <style>
+    :root{--accent:#1f6feb;--muted:#6b7280;--bg:#f7f9fc;--card:#ffffff;--maxw:1100px;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;color:#0f1724}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);line-height:1.5}
+    .container{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{margin:0;font-size:1.5rem}
+    .meta{color:var(--muted);font-size:0.95rem}
+    nav{background:transparent;padding:8px 0;margin-bottom:12px}
+    .navlinks{display:flex;gap:12px;flex-wrap:wrap}
+    .navlinks a{color:var(--accent);text-decoration:none;font-weight:600}
+    .card{background:var(--card);border-radius:10px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06);margin-bottom:18px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start}
+    .hero img{width:100%;height:auto;border-radius:8px;object-fit:cover}
+    h2{margin:8px 0 12px}
+    .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .plan img{width:100%;height:220px;object-fit:cover;border-radius:6px;border:1px solid #eef6ff}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:10px;border-bottom:1px solid #eef2f7;text-align:left;font-size:0.95rem}
+    th{background:#fbfdff;color:#0f1724}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .download-btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    footer{color:var(--muted);font-size:0.9rem;margin-top:18px;text-align:center}
+    @media (max-width:920px){.hero{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PA</div>
+        <div>
+          <h1>Las Pastillas del Abuelo</h1>
+          <div class="meta">Matias Arias, Francisco Bargiga, Ignacio Carrillo, Vittorio De Santis, Lucas Finamore, Joaquín Melgar Gatti y Erik Wagner</div>
+        </div>
+      </div>
+      <div class="meta">Informe técnico</div>
+    </header>
+
+    <nav class="navlinks">
+      <a href="#portada">Portada</a>
+      <a href="#planes">Planes</a>
+      <a href="#modelo">Modelo Digital</a>
+      <a href="#costos">Estadísticas de Costos</a>
+      <a href="#docs">Documentación</a>
+    </nav>
+
+    <!-- Portada -->
+    <section id="portada" class="card hero">
+      <div>
+        <h2>Introducción y objetivo</h2>
+        <p class="meta">Los errores en la administración de medicamentos son un problema significativo, sobre todo en adultos mayores. Este prototipo propone un dispensador económico, con alarma y gran capacidad, fácil de usar y de rellenar.</p>
+        <p class="meta"><strong>Objetivo:</strong> Prototipar un dispensador que reduzca errores de toma mediante alarmas programables y apertura automática de compartimentos.</p>
+
+        <div style="margin-top:14px">
+          <a class="download-btn" href="Surprising Bruticus-Blorr.zip" download>Descargar modelo (.zip)</a>
+          <a class="download-btn" style="background:#0f1724;margin-left:8px" href="Las Pastillas del Abuelo (1).docx" download>Descargar documento (.docx)</a>
+        </div>
+      </div>
+
+      <aside>
+        <img src="frontal.png" alt="Frontal">
+        <div style="margin-top:8px;color:var(--muted);font-size:0.95rem">Vista frontal representativa</div>
+      </aside>
+    </section>
+
+    <!-- Planes -->
+    <section id="planes" class="card">
+      <h2>Planes del Prototipo</h2>
+      <p class="meta">Vistas técnicas: frontal, lateral y superior. Medidas estimadas y listado de materiales por pieza.</p>
+
+      <div class="plans">
+        <div class="plan">
+          <h3 style="margin:10px 0">Frontal</h3>
+          <img src="frontal.png" alt="Frontal">
+        </div>
+        <div class="plan">
+          <h3 style="margin:10px 0">Lateral</h3>
+          <img src="lateral.png" alt="Lateral">
+        </div>
+        <div class="plan">
+          <h3 style="margin:10px 0">Detras</h3>
+          <img src="superior.png" alt="Superior">
+        </div>
+      </div>
+
+      <h3 style="margin-top:14px">Medidas aproximadas</h3>
+      <p class="meta">Valores estimados — confirmar con archivo 3D antes de fabricar.</p>
+      <table>
+        <thead><tr><th>Dimensión</th><th>Valor (aprox.)</th></tr></thead>
+        <tbody>
+          <tr><td>Ancho (frontal)</td><td>28 cm</td></tr>
+          <tr><td>Profundidad</td><td>22 cm</td></tr>
+          <tr><td>Altura total</td><td>30 cm</td></tr>
+          <tr><td>Altura cuerpo (sin tapa)</td><td>22 cm</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Listado de materiales por pieza</h3>
+      <table>
+        <thead><tr><th>Pieza</th><th>Material sugerido</th><th>Observaciones</th></tr></thead>
+        <tbody>
+          <tr><td>Carcasa principal</td><td>PLA / ABS</td><td>Impresión 3D en piezas ensamblables</td></tr>
+          <tr><td>Tapa inclinada</td><td>PETG / PLA</td><td>Impresión o mecanizado</td></tr>
+          <tr><td>Compartimentos</td><td>PLA</td><td>Compartimentos individuales por toma</td></tr>
+          <tr><td>Mecanismo de apertura</td><td>Servomotor + palanca (PLA soporte)</td><td>Servo 9g o similar</td></tr>
+          <tr><td>Electrónica</td><td>ESP32 / Arduino Nano, buzzer, LED</td><td>Programable para alarmas</td></tr>
+          <tr><td>Alimentación</td><td>Adaptador 5V</td><td>5V/2A recomendado</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Modelo Digital -->
+    <section id="modelo" class="card">
+      <h2>Modelo Digital</h2>
+      <p class="meta">Capturas exportadas del modelo 3D. Botón de descarga del ZIP que incluye .STL/.OBJ.</p>
+
+      <div class="grid-2">
+        <div>
+          <h3>Vistas</h3>
+          <img src="frontal.png" style="width:100%;border-radius:8px;margin-bottom:8px">
+          <img src="lateral.png" style="width:100%;border-radius:8px;margin-bottom:8px">
+          <img src="superior.png" style="width:100%;border-radius:8px">
+        </div>
+        <div>
+          <h3>Archivos disponibles</h3>
+          <p class="meta">Descarga los archivos 3D exportados por Tinkercad:</p>
+          <a class="download-btn" href="Surprising Bruticus-Blorr.zip" download>Descargar .ZIP (STL / OBJ)</a>
+
+          <h4 style="margin-top:14px">Notas</h4>
+          <ul style="color:var(--muted)">
+            <li>Los .STL/.OBJ pueden abrirse en slicers o en Tinkercad/Fusion para verificar y escalar.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Costos -->
+    <section id="costos" class="card">
+      <h2>Estadísticas de Costos (estimadas)</h2>
+      <p class="meta">Precios de referencia en USD (varían según proveedor y país).</p>
+      <table>
+        <thead><tr><th>Material / Item</th><th>Cantidad</th><th>Precio unit. (USD)</th><th>Subtotal (USD)</th></tr></thead>
+        <tbody>
+          <tr><td>Filamento PLA (1 kg)</td><td>0.8 kg</td><td>20.00</td><td>16.00</td></tr>
+          <tr><td>Servomotor 9g</td><td>2</td><td>4.00</td><td>8.00</td></tr>
+          <tr><td>Microcontrolador (ESP32 / Nano)</td><td>1</td><td>8.00</td><td>8.00</td></tr>
+          <tr><td>Buzzer + LED</td><td>1 kit</td><td>3.50</td><td>3.50</td></tr>
+          <tr><td>Fuente 5V/2A</td><td>1</td><td>6.00</td><td>6.00</td></tr>
+          <tr><td>Conectores / cables</td><td>varios</td><td>4.00</td><td>4.00</td></tr>
+          <tr><td>Mano de obra / impresión</td><td>—</td><td>20.00</td><td>20.00</td></tr>
+          <tr><td>Tornillería y pequeños</td><td>—</td><td>5.00</td><td>5.00</td></tr>
+          <tr style="font-weight:700"><td>Total aproximado (USD)</td><td></td><td></td><td>70.50</td></tr>
+        </tbody>
+      </table>
+      <p class="meta" style="margin-top:8px">Conversión ejemplo: 1 USD ≈ 1200 ARS → Total ≈ 84.600 ARS (usar cotización vigente).</p>
+    </section>
+
+    <!-- Documentación -->
+    <section id="docs" class="card">
+      <h2>Documentación Adicional</h2>
+      <p class="meta">Archivos disponibles para descarga.</p>
+      <ul>
+        <li><a href="Las Pastillas del Abuelo (1).docx" download>Documento del proyecto (.docx)</a></li>
+        <li><a href="Surprising Bruticus-Blorr.zip" download>Modelo 3D (.zip)</a></li>
+      </ul>
+    </section>
+
+    <footer class="card" style="text-align:left">
+      <strong>Notas finales</strong>
+      <p style="color:var(--muted);margin-top:6px">Este informe es una presentación técnica inicial. Las medidas son aproximadas.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scroll para anclas
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id=a.getAttribute('href').slice(1);
+        const el=document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    });
+  </script>
+</body>
+</html>
